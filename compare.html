@@ -20,7 +20,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:15px/1.
 <div class="hint" id="hint">Drag to compare</div></div>
 <script>
 const q=new URLSearchParams(location.search),c=(q.get('c')||'head').replace(/[^a-z0-9_-]/gi,'');
-before.src='img/'+c+'_before.jpg';after.src='img/'+c+'_after.jpg';
+const e=(q.get('e')||'').replace(/[^a-z0-9_-]/gi,'');before.src='img/'+c+'_before.jpg';after.src='img/'+c+(e?'_'+e:'')+'_after.jpg';
 if(q.get('l'))tl.textContent=q.get('l');if(q.get('r'))tr.textContent=q.get('r');
 let drag=false;
 function set(x){const r=w.getBoundingClientRect();let p=Math.min(100,Math.max(0,(x-r.left)/r.width*100));

@@ -1,0 +1,12 @@
+{"tabs":{
+ "sfr":{"name":"SculptRemesher (free)","label":"SculptRemesher","e":"","cases":[
+  {"id":"dense_head","title":"Dense head","caption":"Dense sculpt down to clean quads: a 353,674-face voxel-remeshed head (left). Target 5,000, Keep Forms on: 10,508 faces, 99.8% quads, 60 s (right)."},
+  {"id":"dense_body","title":"Dense body","caption":"A 123,028-face voxel-remeshed body (left). Target 8,000: 18,790 faces, 99.5% quads (right). Mirror X failed on this mesh, so this result is not symmetrical. Bloom handles it (see the Bloom tab)."},
+  {"id":"low_head","title":"Low-poly head","caption":"Low-poly up to even quads: a 1,056-face base head (left). Target 4,000: 4,036 quads in 5 s, form kept (right)."},
+  {"id":"low_hand","title":"Low-poly hand","caption":"An 880-face base hand (left). Target 3,000, Keep Forms on: 5,544 faces, 99.8% quads in 21 s (right)."}]},
+ "bloom":{"name":"Bloom Remesher (coming to Sculpt Kit)","label":"Bloom","e":"bloom","cases":[
+  {"id":"dense_head","title":"Dense head","caption":"Same 353,674-face head (left). Target 5,000, defaults: 7,088 quads, 100% quads, mirror-symmetric (found automatically), 30 s (right)."},
+  {"id":"dense_body","title":"Dense body","caption":"Same 123,028-face body (left). Target 8,000, Mirror X: 31,788 faces, 99.6% quads, 38 s (right). Bloom raised the count by itself to keep the fingers and face."},
+  {"id":"low_head","title":"Low-poly head","caption":"Same 1,056-face head (left). Target 4,000: 3,876 quads, mirror-symmetric, 4 s (right)."},
+  {"id":"low_hand","title":"Low-poly hand","caption":"Same 880-face hand (left). Target 3,000: 9,249 faces, 99.8% quads, 8 s (right). Bloom's automatic count went higher here."}]}
+}}
