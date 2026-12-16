@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PeachForge</title><style>
+:root{--bg:#141416;--fg:#f3efe9;--mut:#b9b2a9;--acc:#ff9f7a}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:32px 16px}
+h1{margin:0 0 4px}p{color:var(--mut)}
+iframe{width:100%;aspect-ratio:16/10;border:0;border-radius:14px;background:#000;margin:18px 0 6px}
+.cap{color:var(--mut);font-size:14px;margin:0 0 18px}
+a{color:var(--acc)}
+</style></head><body><main>
+<h1>PeachForge</h1>
+<p>Blender tools made by a sculptor, for sculptors.</p>
+<h2>SculptRemesher (free)</h2>
+<p>Turn a messy sculpt into clean quads in one click. Drag the slider to compare.</p>
+<iframe src="compare.html?c=head" title="Head: original vs remeshed" loading="lazy"></iframe>
+<p class="cap" id="head">Sculpted head: 59,998 triangles (left). Target Quads 4,000, Keep Forms on, one click: 8,433 faces (99.8% quads) in 35 s (right).</p>
+<iframe src="compare.html?c=hand" title="Hand: original vs remeshed" loading="lazy"></iframe>
+<p class="cap" id="hand">Hand: 60,000 triangles (left). Target Quads 3,000, Keep Forms on, one click: 6,442 faces (100.0% quads) in 19 s (right).</p>
+<iframe src="compare.html?c=suzanne" title="Suzanne: original vs remeshed" loading="lazy"></iframe>
+<p class="cap" id="suzanne">Suzanne: 60,000 triangles (left). Target Quads 2,500, Keep Forms on, one click: 5,396 faces (99.7% quads) in 19 s (right).</p>
+<iframe src="compare.html?c=body" title="Body: original vs remeshed" loading="lazy"></iframe>
+<p class="cap" id="body">Full body: 60,000 triangles (left). Target Quads 6,000, Keep Forms on, one click: 14,137 faces (99.6% quads) in 124 s (right).</p>
+<p>Test meshes: CC0 Blender Human Base Meshes (Blender Studio) and Suzanne, made into dense triangle sculpts first.</p>
+</main></body></html>
