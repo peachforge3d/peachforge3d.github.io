@@ -50,7 +50,7 @@
     {
      "id": "low_hand",
      "title": "Low-poly hand",
-     "caption": "Same 880-face hand (left). Matched count: 6,041 faces, 99.7% quads (right)."
+     "caption": "Same 880-face hand (left). Matched count, Keep Sharp Edges on for the flat wrist cut: 6,041 faces, 99.7% quads (right)."
     }
    ]
   }
