@@ -24,6 +24,16 @@
      "id": "low_hand",
      "title": "Low-poly hand",
      "caption": "An 880-face base hand (left). Target 3,000, Keep Forms on: 5,544 faces, 99.8% quads (right)."
+    },
+    {
+     "id": "scifi_cyl",
+     "title": "Hard surface",
+     "caption": "Hard surface too: a sci-fi part built from booleans and bevels, voxel-remeshed to 360,880 triangles (left). Target 6,000, Keep Forms on: 13,240 faces, 99.8% quads (right)."
+    },
+    {
+     "id": "letter_g",
+     "title": "Letter G",
+     "caption": "Lettering keeps its edges: an extruded letter G, voxel-remeshed to 346,816 triangles (left). Target 3,000, Keep Forms on: 8,056 faces, all quads (right)."
     }
    ]
   },
@@ -51,6 +61,16 @@
      "id": "low_hand",
      "title": "Low-poly hand",
      "caption": "Same 880-face hand (left). Matched count, default settings: 6,041 faces, 99.7% quads, flat wrist cut kept round (right)."
+    },
+    {
+     "id": "scifi_cyl",
+     "title": "Hard surface",
+     "caption": "Same 360,880-triangle sci-fi part (left). Default settings, matched count: 13,204 faces, 99.6% quads (right)."
+    },
+    {
+     "id": "letter_g",
+     "title": "Letter G",
+     "caption": "Same 346,816-triangle letter G (left). Default settings, matched count: 7,647 faces, 99.8% quads (right)."
     }
    ]
   }
