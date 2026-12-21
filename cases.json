@@ -65,12 +65,12 @@
     {
      "id": "scifi_cyl",
      "title": "Hard surface",
-     "caption": "Same 360,880-triangle sci-fi part (left). Default settings, matched count: 13,204 faces, 99.6% quads (right)."
+     "caption": "Same 360,880-triangle sci-fi part (left). Default settings, matched count: 12,501 faces, 99.8% quads, slots kept square (right)."
     },
     {
      "id": "letter_g",
      "title": "Letter G",
-     "caption": "Same 346,816-triangle letter G (left). Default settings, matched count: 7,647 faces, 99.8% quads (right)."
+     "caption": "Same 346,816-triangle letter G (left). Default settings, matched count: 7,386 faces, 99.9% quads (right)."
     }
    ]
   }
