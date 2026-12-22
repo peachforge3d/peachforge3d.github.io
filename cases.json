@@ -60,7 +60,7 @@
     {
      "id": "low_hand",
      "title": "Low-poly hand",
-     "caption": "Same 880-face hand (left). Matched count, default settings: 6,041 faces, 99.7% quads, flat wrist cut kept round (right)."
+     "caption": "Same 880-face hand (left). Matched count, default settings: 5,932 faces, 99.6% quads, a clean loop around the flat wrist cut with rings inside it (right)."
     },
     {
      "id": "scifi_cyl",
