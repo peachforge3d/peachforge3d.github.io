@@ -45,27 +45,27 @@
     {
      "id": "dense_head",
      "title": "Dense head",
-     "caption": "Same 353,674-face head (left). Mirror X, set to SculptRemesher's count: 10,820 faces, 99.5% quads, symmetrical (right)."
+     "caption": "Same 353,674-face head (left). Mirror X, set to SculptRemesher's count: 10,982 faces, 99.7% quads, symmetrical (right)."
     },
     {
      "id": "dense_body",
      "title": "Dense body",
-     "caption": "Same 123,028-face body (left, upper half shown). Mirror X: 19,680 faces, 99.3% quads, symmetrical, with loops following the lips (right)."
+     "caption": "Same 123,028-face body (left, upper half shown). Mirror X: 19,908 faces, 99.5% quads, symmetrical, with loops following the lips (right)."
     },
     {
      "id": "low_head",
      "title": "Low-poly head",
-     "caption": "Same 1,056-face head (left). Mirror X, matched count: 3,854 faces, 100% quads (right)."
+     "caption": "Same 1,056-face head (left). Mirror X, matched count: 3,866 faces, 100% quads (right)."
     },
     {
      "id": "low_hand",
      "title": "Low-poly hand",
-     "caption": "Same 880-face hand (left). Matched count, default settings: 5,932 faces, 99.6% quads, a clean loop around the flat wrist cut with rings inside it (right)."
+     "caption": "Same 880-face hand (left). Matched count, default settings: 6,040 faces, 99.9% quads, a clean loop around the flat wrist cut with rings inside it (right)."
     },
     {
      "id": "scifi_cyl",
      "title": "Hard surface",
-     "caption": "Same 360,880-triangle sci-fi part (left). Default settings, matched count: 12,501 faces, 99.8% quads, slots kept square (right)."
+     "caption": "Same 360,880-triangle sci-fi part (left). Default settings, matched count: 13,875 faces, 99.9% quads, slots and the side box kept square (right)."
     },
     {
      "id": "letter_g",
