@@ -50,7 +50,7 @@
     {
      "id": "dense_body",
      "title": "Dense body",
-     "caption": "Same 123,028-face body (left, upper half shown). Mirror X: 19,908 faces, 99.5% quads, symmetrical, with loops following the lips (right)."
+     "caption": "Same 123,028-face body (left, upper half shown). Mirror X: 19,922 faces, 99.6% quads, symmetrical, with loops following the lips (right)."
     },
     {
      "id": "low_head",
@@ -60,7 +60,7 @@
     {
      "id": "low_hand",
      "title": "Low-poly hand",
-     "caption": "Same 880-face hand (left). Matched count, default settings: 6,040 faces, 99.9% quads, a clean loop around the flat wrist cut with rings inside it (right)."
+     "caption": "Same 880-face hand (left). Matched count, default settings: 5,982 faces, 99.9% quads, a clean loop around the flat wrist cut with rings inside it (right)."
     },
     {
      "id": "scifi_cyl",
