@@ -50,7 +50,7 @@
     {
      "id": "dense_body",
      "title": "Dense body",
-     "caption": "Same 123,028-face body (left, upper half shown). Mirror X: 19,864 faces, 99.7% quads, symmetrical, with loops following the lips (right)."
+     "caption": "Same 123,028-face body (left, upper half shown). Mirror X: 20,066 faces, 99.7% quads, symmetrical, with loops following the lips and eyes (right)."
     },
     {
      "id": "low_head",
@@ -65,7 +65,7 @@
     {
      "id": "scifi_cyl",
      "title": "Hard surface",
-     "caption": "Same 360,880-triangle sci-fi part (left). Default settings, matched count: 13,482 faces, 99.9% quads, slots and the side box kept square (right)."
+     "caption": "Same 360,880-triangle sci-fi part (left). Default settings, matched count: 13,373 faces, 99.9% quads, slots and the side box kept square (right)."
     },
     {
      "id": "letter_g",
