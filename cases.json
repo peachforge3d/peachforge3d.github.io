@@ -38,7 +38,7 @@
    ]
   },
   "bloom": {
-   "name": "Bloom Remesher (coming to Sculpt Kit)",
+   "name": "Bloom Remesher (in the Sculpt Kit)",
    "label": "Bloom",
    "e": "bloom",
    "cases": [
